@@ -1,10 +1,11 @@
 VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
---------------------------------------------------------------------------------------------------------------------------------------------
+
 (Update 1.7: Physical Deployables comming soon) ( Still needs more testing )
+
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
---------------------------------------------------------------------------------------------------------------------------------------------
+
 
 Note: In PAYDAY 2 VR, attaching a red dot or any other sight can cause CPU frame-time spikes (the red bars in performance overlays such as fpsVR). This happens in the base game too. For the smoothest experience, aim with your gun’s iron sights.
  
