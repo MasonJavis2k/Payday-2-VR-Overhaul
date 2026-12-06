@@ -62,7 +62,7 @@ Each pistol in your hands now reloads on its own
      - Split ammo (optional , off by default): Options > Mod Options > VR Overhaul > Akimbo: separate ammo per gun 
 turn it on in the menu to make each pistol fire only the rounds in its own magazine. Off = like the base game, both pistols share the ammo,  you still need to reload both pistols to get the full total
 * The off-hand thumbstick is not used, it stays as sprint
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 (New Update 1.6)  (Careful, you might end up throwing your VR controller too)
 - Throwables
      - Pick up a throwable, swing your arm, and release Grip to throw it. You can use either hand. With Body Holsters enabled, reach for your configured throwable slot. You can also use the standard VR belt
@@ -82,7 +82,7 @@ The Throwing Knife, Ace of Spades, Shuriken, Throwing Axe, and Javelin can recei
  -  Magazine Release ( This lets you pick up throwables with your gun hand without accidentally dropping the magazine )
 Press A to release the magazine from a weapon held in your right hand, or X for your left hand. Turn off Magazine Release to use Grip.
 * Go to VRPlus - Comfort Options - set Artificial Crouching Scale to Disabled before using Magazine Release
- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  
 - Reload guide
  For new players, the part you need to grab next blinks on the gun
  * Turn it on/off in the mod options (Reload guide)
