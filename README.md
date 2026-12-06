@@ -13,6 +13,7 @@ Pick up supported deployables from the VR belt with Grip. Return an unused item 
 - **Armor Bag** — Carry the closed case by its handle. Grip it with both hands and hold either trigger to equip the armor selected in your loadout.
 
 Melee with Doctor Bag, Body Bag Case, Armor Bag
+
 Hold Grip and swing a closed Doctor Bag, Body Bag Case, or Armor Bag to strike enemies. The case itself makes contact, and each hit uses the same Punch damage setting as gun bashes and punches. A lethal hit sends the enemy’s body flying in the direction of the swing
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
