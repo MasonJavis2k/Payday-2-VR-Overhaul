@@ -7,7 +7,8 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Update 1.7: Physical Deployables
+**Update 1.7**: Physical Deployables
+
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
 
 - **Doctor Bag and Body Bag Case** — Carry the case by its handle and open the lid with your free hand before deploying it. You can close the lid again. A closed case dropped on the floor disappears without spending a charge.
