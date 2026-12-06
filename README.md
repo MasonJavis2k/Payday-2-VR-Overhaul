@@ -2,7 +2,7 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
 
-(Update 1.7: Physical Deployables comming soon) ( Still needs more testing )
+**(Update 1.7: Physical Deployables comming soon) ( Still needs more testing )**
 
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
 
