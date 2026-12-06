@@ -2,9 +2,18 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
 
-**(Update 1.7: Physical Deployables comming soon) ( Still needs more testing )**
-
+Update 1.7: Physical Deployables
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
+
+- **Doctor Bag and Body Bag Case** — Carry the case by its handle and open the lid with your free hand before deploying it. You can close the lid again. A closed case dropped on the floor disappears without spending a charge.
+- **Ammo Bag and Ordnance Bag** — Drop or throw either bag to deploy it on landing. The Ordnance Bag is held by the fabric handle above the zipper.
+- **First Aid Kit** — Drop or throw it for later use, or grip it with both hands and hold either trigger to heal directly.
+- **Sentry Gun and Suppressed Sentry Gun** — Place, drop, or throw a sentry with one hand while keeping your weapon in the other. Sentries bounce off walls and deploy on suitable surfaces. Pick up a deployed sentry by any of its four legs to move it or return it to the belt.
+- **ECM Jammer and Trip Mine** — Drop them onto a flat surface, throw them against a wall, or press the back against a wall and pull the trigger on the hand holding the device.
+- **Armor Bag** — Carry the closed case by its handle. Grip it with both hands and hold either trigger to equip the armor selected in your loadout.
+
+Melee with Doctor Bag, Body Bag Case, Armor Bag
+Hold Grip and swing a closed Doctor Bag, Body Bag Case, or Armor Bag to strike enemies. The case itself makes contact, and each hit uses the same Punch damage setting as gun bashes and punches. A lethal hit sends the enemy’s body flying in the direction of the swing
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Note: In PAYDAY 2 VR, attaching a red dot or any other sight can cause CPU frame-time spikes (the red bars in performance overlays such as fpsVR). This happens in the base game too. For the smoothest experience, aim with your gun’s iron sights.
