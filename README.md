@@ -1,7 +1,12 @@
+Note: In PAYDAY 2 VR, attaching a red dot or any other sight can cause CPU frame-time spikes (the red bars in performance overlays such as fpsVR). This happens in the base game too. For the smoothest experience, aim with your gun’s iron sights.
+ 
+All test videos were recorded directly on the Meta Quest 3 headset, not captured on the PC. The game ran on an RTX 5070 (12 GB) at 90 FPS, so the footage may not look perfectly smooth.
+
 VR Overhaul is now compatible with PD2 VR Body Holsters
+
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
-
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Update 1.7: Physical Deployables
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
 
@@ -17,10 +22,7 @@ Melee with Doctor Bag, Body Bag Case, Armor Bag
 Hold Grip and swing a closed Doctor Bag, Body Bag Case, or Armor Bag to strike enemies. The case itself makes contact, and each hit uses the same Punch damage setting as gun bashes and punches. A lethal hit sends the enemy’s body flying in the direction of the swing
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Note: In PAYDAY 2 VR, attaching a red dot or any other sight can cause CPU frame-time spikes (the red bars in performance overlays such as fpsVR). This happens in the base game too. For the smoothest experience, aim with your gun’s iron sights.
- 
-All test videos were recorded directly on the Meta Quest 3 headset, not captured on the PC. The game ran on an RTX 5070 (12 GB) at 90 FPS, so the footage may not look perfectly smooth.
- 
+
 Tested with This mod has been played together with the following mods without problems: 
 - VR Improvements / VRPlus ( Requirements ): https://modworkshop.net/mod/45143
 - VR Fixes ( Requirements ): https://modworkshop.net/mod/45520
