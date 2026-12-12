@@ -7,6 +7,11 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Update 1.8: Cover Your Eyes Against Flashbangs
+- When an enemy throws a flashbang, raise a free hand in front of your eyes and keep it there until the grenade goes off
+*Covering your eyes reduces the whiteout to a brief flash, even if you’re facing the grenade. You’ll still hear the explosion and the usual ringing in your ears*
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 **Update 1.7**: Physical Deployables
 
 Pick up supported deployables from the VR belt with Grip. Return an unused item to its belt slot and release Grip to stow it
