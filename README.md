@@ -7,6 +7,18 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Update 1.9: Shotgun Tactical Reload
+- Manual shell loading. Grab shells from your belt and push them into the loading port. You can top up supported shotguns at any time
+- Fast Shotgun Reload. Flick shells into the loading port to insert up to two per motion. With this option off, supported shotguns deal 50% more damage and stagger enemies when a shot hits their shield
+- Break-action reloads. Open the Mosconi 12G, Joceline O/U 12G, or Claire 12G with A/X on your weapon hand. Only spent shells eject. Reload the empty chambers, then flick the barrels up or lift them closed with your off hand
+- Cloaker defense. Raise your weapon to block a charging Cloaker. With Counterstrike Ace, a successful block knocks the Cloaker down
+  Raven Rebuild
+- Raven pump cycle. Fire up to two shots before pumping, with a fire rate of 400 RPM between shots
+Recommended: Install Gadget Lag Fix. Holding the Raven in VR can cause CPU stutter, even with no attachments
+- Bolt release after an empty reload. On supported rifles and SMGs, insert a fresh magazine and press the magazine release button to send the bolt forward
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 Update 1.8: Cover Your Eyes Against Flashbangs
 - When an enemy throws a flashbang, raise a free hand in front of your eyes and keep it there until the grenade goes off
 *Covering your eyes reduces the whiteout to a brief flash, even if you’re facing the grenade. You’ll still hear the explosion and the usual ringing in your ears*
