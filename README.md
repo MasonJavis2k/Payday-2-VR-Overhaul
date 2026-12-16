@@ -6,6 +6,8 @@ VR Overhaul is now compatible with PD2 VR Body Holsters
 
 Download link: https://www.nexusmods.com/payday2/mods/1004
 
+VR Overhaul Nexus mods
+https://www.nexusmods.com/payday2/mods/986?tab=description
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Update 1.9: Shotgun Tactical Reload
 - Manual shell loading. Grab shells from your belt and push them into the loading port. You can top up supported shotguns at any time
