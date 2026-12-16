@@ -15,6 +15,8 @@ Update 1.9: Shotgun Tactical Reload
   Raven Rebuild
 - Raven pump cycle. Fire up to two shots before pumping, with a fire rate of 400 RPM between shots
 Recommended: Install Gadget Lag Fix. Holding the Raven in VR can cause CPU stutter, even with no attachments
+- NEW Gadget Lag Fix ( Requirements & Recommended ): https://www.nexusmods.com/payday2/mods/1020
+
 - Bolt release after an empty reload. On supported rifles and SMGs, insert a fresh magazine and press the magazine release button to send the bolt forward
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
