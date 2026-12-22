@@ -14,6 +14,32 @@ VR Overhaul Nexus mods
 
 https://www.nexusmods.com/payday2/mods/986
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Update 2.0: Manual Reload for Modded Weapons
+
+How to Install Modded Weapons
+- Simply download the weapon mod and place it in the game’s mod folder
+
+How to Calibrate a Modded Weapon
+- Show the interaction spheres. Equip the weapon you want to calibrate. In the VR Overhaul settings, enable Weapon calibration, Show grab points, and Edit points.
+- Position the spheres. Use your off hand to grab each sphere, move it to the matching spot on the weapon, and release Grip to save its position. A rough fit is fine as long as the sphere is easy to reach.
+- Select the main moving part. Turn off Edit points, then enable Pick handle object.
+- Find the charging handle. Place your off hand inside the charging handle sphere. Press and release Grip repeatedly to cycle through the weapon’s model parts until the charging handle itself blinks.
+- Save the selection. Turn off Pick handle object once the correct part is blinking. The selection is saved automatically for that weapon. If a second part moves with the charging handle, such as an ejection port cover, enable Pick 2nd moving part. Use the same charging handle sphere and press and release Grip until the second part blinks, then turn that option off.
+- Test the weapon. Turn off Weapon calibration and try reloading to check the grab points and how the selected parts move
+
+VR Overhaul + Carry Stacker
+Download: Carry-Stacker-Reloaded
+
+Manual Loot Bag Handling
+- Stow loot bags over your belt and swing your hand to throw them. 
+- This option is enabled by default. Turn it off to use the standard PAYDAY 2 VR button controls for loot bags.
+- Options → Mod Options → VR Overhaul → Manual Loot Bag Handling
+
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Update 1.9: Shotgun Tactical Reload
 - Manual shell loading. Grab shells from your belt and push them into the loading port. You can top up supported shotguns at any time
 - Fast Shotgun Reload. Flick shells into the loading port to insert up to two per motion. With this option off, supported shotguns deal 50% more damage and stagger enemies when a shot hits their shield
