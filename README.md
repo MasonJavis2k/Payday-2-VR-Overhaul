@@ -29,7 +29,8 @@ How to Calibrate a Modded Weapon
 - Test the weapon. Turn off Weapon calibration and try reloading to check the grab points and how the selected parts move
 
 VR Overhaul + Carry Stacker
-Download: Carry-Stacker-Reloaded
+
+https://github.com/enragedpixel/Carry-Stacker-Reloaded
 
 Manual Loot Bag Handling
 - Stow loot bags over your belt and swing your hand to throw them. 
